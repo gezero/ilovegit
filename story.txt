@@ -1,1 +1,1 @@
-I have always enjoyed tools that make teamwork in software better. Git is one of those tools for me.
+I have always enjoyed tools that make teamwork in software better. Git is one of those tools for me. It is more than version control.
